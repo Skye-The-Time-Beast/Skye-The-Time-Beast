@@ -10,4 +10,4 @@
   - I'm a beginner in Linux!
           <sub>  * I am running Arch Linux! * </sub>
   - I am also a beginner in programming!
-          <sub>  * I am learning Java & Rust! * </sub>
+          <sub>  * I am learning Java, HTML, CSS and Javascript! * </sub>
