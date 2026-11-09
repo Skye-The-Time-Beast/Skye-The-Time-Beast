@@ -12,4 +12,4 @@
   - at the end of the day
            <sub>  * woof * </sub>
   - From the greatest city in the world -
-           <sub>  * Liverpool! 🐦‍🔥 * </sub>
+           <sub>Liverpool! 🐦‍🔥</sub>
