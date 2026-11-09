@@ -7,7 +7,9 @@
 </p>
 
   - They/He/She/Dog
-  - I'm a beginner in Linux!
-          <sub>  * I am running Arch Linux! * </sub>
-  - I am also a beginner in programming!
-          <sub>  * I am learning Java, HTML, CSS and Javascript! * </sub>
+  - I'm a uni student in software engineering!
+          <sub>  * I am running Linux/MacOS! * </sub>
+  - at the end of the day
+           <sub>  * woof * </sub>
+  - From the greatest city in the world -
+           <sub>  * Liverpool! 🐦‍🔥 * </sub>
