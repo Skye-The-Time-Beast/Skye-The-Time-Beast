@@ -18,6 +18,20 @@ Puppy Drago's Github!
 
 <h1> </h1>
 
+<div float="left" alighn="center">
+  <div>
+    <kbd>
+      <br>
+        &nbsp;   Arch Linux | MacOS | M4 MacBook Air &nbsp;
+      <br> <br>
+    </kbd>
+  </div>
+  <br>
+</div>
+
+
+<h1> </h1>
+
 <h3> My Status! </h3>
 <p align="center">
   <a href="https://www.last.fm/user/SkyeTheAltYeen">
