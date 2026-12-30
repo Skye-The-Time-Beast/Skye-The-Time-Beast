@@ -1,5 +1,5 @@
 <h1 align="center">
-<img src="https://tenor.com/view/paw-cute-dog-pet-gif-17235846" width="4%">
+<img src="https://media.tenor.com/LeceqO16MYYAAAAj/paw-cute.gif" width="4%">
 Puppy Drago's Github! 
 </h1>
 
