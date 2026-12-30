@@ -8,13 +8,7 @@ Puppy Drago's Github!
  <img src="https://media.tenor.com/Snh7sGZzVbMAAAAj/lain.gif"> 
 </p>
 
-  - They/He/She/Dog
-  - I'm a uni student in software engineering!
-          <sub>  * I am running Linux/MacOS! * </sub>
-  - at the end of the day
-           <sub>  * woof * </sub>
-  - From the greatest city in the world -
-           <sub>Liverpool! 🐦‍🔥</sub>
+<h3 align="center"> 𝙴𝚟𝚎𝚛𝚢𝚋𝚘𝚍𝚢 𝚕𝚘𝚟𝚎𝚜 𝙻𝚊𝚒𝚗! </h3>
 
 <h1> </h1>
 
