@@ -18,7 +18,9 @@ Puppy Drago's Github!
 
 <h1> </h1>
 
-<div float="left" alighn="center">
+<h3 align="center"> Specs </h3>
+
+<div float="left" align="center">
   <div>
     <kbd>
       <br>
