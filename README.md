@@ -1,5 +1,6 @@
 <h1 align="center">
-ＳｋｙｅＴｈｅＴｉｍｅＢｅａｓｔ＇ｓ Ｇｉｔｈｕｂ
+<img src="https://tenor.com/view/paw-cute-dog-pet-gif-17235846" width="4%">
+Puppy Drago's Github! 
 </h1>
 
 <p align="center">
