@@ -36,7 +36,7 @@
   </h3>
   <p>
   - Java <br>
-  - Rust
+  - Rust <br>
   - SQL
   </p>
 </div>
