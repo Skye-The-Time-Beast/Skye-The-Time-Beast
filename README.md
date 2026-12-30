@@ -5,7 +5,7 @@ Puppy Drago's Github!
 </h1>
 
 <p align="center">
- <img src="https://giffiles.alphacoders.com/171/171476.gif"> 
+ <img src="https://media.tenor.com/Snh7sGZzVbMAAAAj/lain.gif"> 
 </p>
 
   - They/He/She/Dog
