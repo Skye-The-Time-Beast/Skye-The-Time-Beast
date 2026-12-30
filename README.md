@@ -1,6 +1,6 @@
 <h1 align="center">
 <img src="https://media.tenor.com/LeceqO16MYYAAAAj/paw-cute.gif" width="4%">
-Puppy Drago's Github!
+𝙋𝙪𝙥𝙥𝙮 𝘿𝙧𝙖𝙜𝙤'𝙨 𝙂𝙞𝙩𝙝𝙪𝙗
 <img src="https://media.tenor.com/cmUqm9xgkggAAAAj/lain-dancing.gif" width="4%">
 </h1>
 
@@ -9,6 +9,16 @@ Puppy Drago's Github!
 </p>
 
 <h3 align="center"> 𝙴𝚟𝚎𝚛𝚢𝚋𝚘𝚍𝚢 𝚕𝚘𝚟𝚎𝚜 𝙻𝚊𝚒𝚗! </h3>
+
+<h1> </h1>
+
+<div align="center">
+𝘜𝘯𝘪𝘷𝘦𝘳𝘴𝘪𝘵𝘺 𝘚𝘵𝘶𝘥𝘦𝘯𝘵 ■ 𝘚𝘰𝘧𝘵𝘸𝘢𝘳𝘦 𝘌𝘯𝘨𝘪𝘯𝘦𝘳𝘳𝘪𝘯𝘨
+<br>
+𝘕𝘰𝘯-𝘉𝘪𝘯𝘢𝘳𝘺 ■ 𝘛𝘩𝘦𝘺/𝘏𝘦/𝘚𝘩𝘦/𝘞𝘰𝘰𝘧
+<br>
+𝘓𝘪𝘷𝘦𝘳𝘱𝘰𝘰𝘭 ■ 𝘜𝘯𝘪𝘵𝘦𝘥 𝘒𝘪𝘯𝘨𝘥𝘰𝘮
+</div>
 
 <h1> </h1>
 
@@ -28,7 +38,7 @@ Puppy Drago's Github!
 
 <h1> </h1>
 
-<h3> My Status! </h3>
+<h3 align="center"> My Status! </h3>
 <p align="center">
   <a href="https://www.last.fm/user/SkyeTheAltYeen">
     <img
