@@ -19,6 +19,14 @@ Puppy Drago's Github!
 <h1> </h1>
 
 <h3> My Status! </h3>
-
-![My scrobbles](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen)
+<p align="center">
+  <a href="https://www.last.fm/user/SkyeTheAltYeen">
+    <img
+    src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen" width="48%" valign="top" />
+  </a>
+  <a href="https://www.last.fm/user/SkyeTheAltYeen">
+    <img
+    src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen" width="48%" valign="top" />
+  </a>
+</p>
 
