@@ -24,9 +24,9 @@ Puppy Drago's Github!
     <img
     src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen" width="48%" valign="top" />
   </a>
-  <a href="https://www.last.fm/user/SkyeTheAltYeen">
+  <a href="https://discord.com/users/97029788870377472">
     <img
-    src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen" width="48%" valign="top" />
+    src="https://lanyard.cnrad.dev/api/97029788870377472?theme=dark" width="48%" valign="top" />
   </a>
 </p>
 
