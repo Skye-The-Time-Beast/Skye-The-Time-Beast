@@ -8,7 +8,7 @@
  <img src="https://media.tenor.com/Snh7sGZzVbMAAAAj/lain.gif"> 
 </p>
 
-<h3 align="center"> 𝙴𝚟𝚎𝚛𝚢𝚋𝚘𝚍𝚢 𝚕𝚘𝚟𝚎𝚜 𝙻𝚊𝚒𝚗! </h3>
+<h3 align="center"> ■ 𝙴𝚟𝚎𝚛𝚢𝚋𝚘𝚍𝚢 𝚕𝚘𝚟𝚎𝚜 𝙻𝚊𝚒𝚗! ■ </h3>
 
 <h1> </h1>
 
@@ -39,6 +39,10 @@
   - Rust <br>
   - SQL
   </p>
+
+<h3>
+ ■ 𝙻𝚎𝚝𝚜 𝚖𝚎𝚛𝚐𝚎 𝚠𝚒𝚝𝚑 𝚝𝚑𝚎 𝚠𝚒𝚛𝚎𝚍 𝚞𝚜𝚒𝚗𝚐 𝚊 𝚝𝚑𝚒𝚗𝚔𝚙𝚊𝚍 𝚊𝚗𝚍 𝚝𝚑𝚎 𝚙𝚞𝚋𝚕𝚒𝚌 𝚆𝙸-𝙵𝙸 𝚊𝚝 𝙽𝚊𝚋𝚣𝚢𝚜 ~~𝚕𝚊𝚍~~ 𝚝𝚠𝚒𝚗 ■ 
+</h3>
 </div>
 
 
