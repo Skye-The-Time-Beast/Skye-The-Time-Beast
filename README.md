@@ -15,7 +15,7 @@
 <div align="center">
 <h3> 𝘜𝘯𝘪𝘷𝘦𝘳𝘴𝘪𝘵𝘺 𝘚𝘵𝘶𝘥𝘦𝘯𝘵 ■ 𝘚𝘰𝘧𝘵𝘸𝘢𝘳𝘦 𝘌𝘯𝘨𝘪𝘯𝘦𝘦𝘳𝘪𝘯𝘨 </h3>
 <h3> 𝘕𝘰𝘯-𝘉𝘪𝘯𝘢𝘳𝘺 ■ 𝘛𝘩𝘦𝘺/𝘏𝘦/𝘚𝘩𝘦/𝘞𝘰𝘰𝘧 </h3>
-<h3> 𝘓𝘪𝘷𝘦𝘳𝘱𝘰𝘰𝘭 ■ 𝘜𝘯𝘪𝘵𝘦𝘥 𝘒𝘪𝘯𝘨𝘥𝘰𝘮 </h3>
+<h3> <img src="https://media.tenor.com/gogGaOpY0VwAAAAi/lfc-liverpool.gif" width="4%"> 𝘓𝘪𝘷𝘦𝘳𝘱𝘰𝘰𝘭 ■ 𝘜𝘯𝘪𝘵𝘦𝘥 𝘒𝘪𝘯𝘨𝘥𝘰𝘮 </h3>
 </div>
 
 <h1> </h1>
