@@ -15,3 +15,6 @@ Puppy Drago's Github!
            <sub>  * woof * </sub>
   - From the greatest city in the world -
            <sub>Liverpool! 🐦‍🔥</sub>
+
+
+![My scrobbles](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen)
