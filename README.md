@@ -22,7 +22,7 @@ Puppy Drago's Github!
 <p align="center">
   <a href="https://www.last.fm/user/SkyeTheAltYeen">
     <img
-    src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen" width="48%" valign="top" />
+    src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=SkyeTheAltYeen&count=2&theme=dark" width="48%" valign="top" />
   </a>
   <a href="https://discord.com/users/97029788870377472">
     <img
