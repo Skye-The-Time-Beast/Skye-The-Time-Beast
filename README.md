@@ -31,6 +31,14 @@
     </kbd>
   </div>
   <br>
+  <h3>
+    Currently Learning:
+  </h3>
+  <p>
+  - Java <br>
+  - Rust
+  - SQL
+  </p>
 </div>
 
 
